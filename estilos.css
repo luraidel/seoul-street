@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Mate+SC&family=Moirai+One&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Passero+One&family=Rubik+80s+Fade&family=Rubik+Broken+Fax&family=Rubik+Maps&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    font-family: "Mulish", sans-serif;
+}
+
+#textos h1{
+    font-family: "Passero One", serif;
+    font-size: 3em;
+    position: relative;
+    left: -0.5em;
+}
+
+#textos h2{
+    font-weight: 400;
+    position: relative;
+    width: fit-content;
+    font-size: 1.2em;
+    top: -0.7em;
+    right: -1.7em;
+}
+#portada{
+    min-height: 100vh;
+    background-image: url(img/fondo.jpg);
+    background-size: cover;
+    background-position: center bottom 20%;
+}
+
+header{
+    text-align: center;
+    padding: 2em;
+    background: linear-gradient(to bottom, #000000ab, transparent 80%);
+}
+
+#logo{
+    font-family: "Rubik 80s Fade";
+    color: white;
+    font-size: 2em;
+    text-transform: uppercase;
+    letter-spacing: 0.6em;
+}
+
+nav a{
+    color: white;
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 0 0.7em;
+}
+
+#textos{
+    text-align: center;
+    color: white;
+    height: 70vh;
+    align-content: center;
+    width: fit-content;
+    margin: auto;
+}
+
+#textos a{
+    color: white;
+    border: 1.4px solid white;
+    padding: 0.5em 1em;
+    display: inline-block;
+    border-radius: 50px;
+    margin-bottom: 1em;
+}
+
+#textos #invertido{
+    background-color: #c12c22;
+    margin-left: 0.8em;
+    border: 2px solid #c12c22;
+}
+
+
+
+/* TABLET */
+@media all and (min-width:768px){
+
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 1.1em;
+    }
+
+    #textos{
+        font-size: 1.3em;
+    }
+}
+
+/* DESKSTOP */
+@media all and (min-width:1200px){
+
+#textos h1{
+    font-size: 6em;
+}
+
+#textos h2{
+    font-size: 2em;
+    font-weight: 200;
+    left: 2em;
+    top: -0.9em;
+}
+
+#textos{
+    position: relative;
+    bottom: -1.5em;
+}
+}
